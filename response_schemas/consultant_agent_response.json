@@ -1,0 +1,42 @@
+{
+  "agent_name": "Consultant Agent",
+  "agent_id": "69974be03b886b94bdf07612",
+  "description": "Acts as an expert consulting assistant \u2014 answers client queries, drafts recommendations, generates consultation summaries, and provides structured business advice across domains. Maintains conversational context for multi-turn sessions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "advice": "string",
+    "sections": [
+      {
+        "title": "string",
+        "content": "string"
+      }
+    ],
+    "action_items": [
+      "string"
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "advice": "The main consulting advice or response",
+    "sections": [
+      {
+        "title": "Section heading",
+        "content": "Section content"
+      }
+    ],
+    "action_items": [
+      "sample string"
+    ],
+    "summary": "Brief summary of the consultation response"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

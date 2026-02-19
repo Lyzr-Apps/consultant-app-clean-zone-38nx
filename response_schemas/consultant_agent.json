@@ -1,0 +1,48 @@
+{
+  "agent_name": "Consultant Agent",
+  "agent_id": "69974be03b886b94bdf07612",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "advice": {
+        "type": "string",
+        "description": "The main consulting advice or response"
+      },
+      "sections": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "description": "Section heading"
+            },
+            "content": {
+              "type": "string",
+              "description": "Section content"
+            }
+          },
+          "required": ["title", "content"],
+          "additionalProperties": false
+        },
+        "description": "Structured sections of the response"
+      },
+      "action_items": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Specific action items or next steps"
+      },
+      "summary": {
+        "type": "string",
+        "description": "Brief summary of the consultation response"
+      }
+    },
+    "required": ["advice", "sections", "action_items", "summary"],
+    "additionalProperties": false
+  }
+}

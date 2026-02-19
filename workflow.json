@@ -1,0 +1,33 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "consultant_agent",
+      "type": "Agent",
+      "label": "Consultant Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69974be03b886b94bdf07612"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Consultation Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "consultant_agent"
+    },
+    {
+      "source": "consultant_agent",
+      "target": "output_node"
+    }
+  ]
+}
